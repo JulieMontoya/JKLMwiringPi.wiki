@@ -4,9 +4,8 @@ Re-image a new micro-SD card with a pristine Raspbian install, and determine EXA
 installing to make this work.
 Update notes accordingly.
   
-Add a ->read_vector() method, for reading A-to-D converters and similar.
-   _(no:  Better idea!  Change the behaviour of digital_read when called in scalar context,_
-         _so it creates a vector from each bit read.)_
+Add a `->read_vector()` method, for reading A-to-D converters and similar.  
+_(no:  Better idea!  Change the behaviour of digital_read when called in scalar context, so it creates a vector from each bit read.)_
 
 _Turn explanatory comments into proper POD_ --  this is done now.
 
